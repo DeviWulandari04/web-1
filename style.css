@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background:black;
+}
+header{
+    background:rgb(66, 66, 85);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+main{
+    padding: 20px;
+}
+article{
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    width: 100%;
+}
+.content{
+    margin-left: 200px;
+    padding: 20px;
+    flex-grow: 1;
+}
+footer{
+    background: rgb(66,66,85);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.sidebar {
+    flex: 1;
+    background-color: #dce5ed;
+    padding: 70px;
+    margin-left: 20px;
+    margin-bottom: 43px;
+    margin-top: 22px;
+}
+.container {
+    display: flex;
+    padding: 20px;
+}
